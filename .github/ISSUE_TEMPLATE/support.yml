@@ -1,0 +1,43 @@
+name: Spotter support request
+description: Report a problem or ask for help with Spotter.
+title: "Support: "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. GitHub issues are public. Do not include health information, purchase receipts, your Apple ID, or other sensitive personal information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe what you were trying to do, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Spotter version
+      placeholder: For example, 1.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: For example, iPhone 16, iOS 26.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that reliably cause the issue, if known.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included sensitive personal, health, or payment information.
+          required: true
